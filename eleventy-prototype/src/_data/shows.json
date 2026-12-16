@@ -47,6 +47,15 @@
       "details": [
         "\"The Heartbeat, The Hammer\" Premier Screening"
       ]
+    },
+    {
+      "date": "2027-01-03T00:00:00.000Z",
+      "time": "5pm (doors 4pm)",
+      "venue": "Aleshire Gallery",
+      "address": "29 Union Street, Brandon, VT",
+      "details": [
+        "\"The Heartbeat, The Hammer\" Screening"
+      ]
     }
   ]
 }
